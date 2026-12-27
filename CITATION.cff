@@ -2,15 +2,9 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "FoG lower-back cue controller transfer: code and registered analysis plan"
 authors:
-  - family-names: Soliman
-    given-names: Ahmed M.
   - family-names: Nashaat Gamil
     given-names: Doaa Y.
-  - family-names: Hammad
-    given-names: Muhammed S.
-  - family-names: Hassan
-    given-names: Mohammed A.
-version: 1.4.1
+version: 1.4.2
 date-released: 2026-10-16
 license: MIT
 repository-code: "https://github.com/Gameel2026/FoG-lower-back-cue-controller-transfer"
